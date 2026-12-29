@@ -54,8 +54,8 @@
     return notices.map(n => `<article class="notice">${badge(esc(n.categoria || 'Novità'))}<div><h3>${esc(n.titolo)}</h3><p>${esc(n.testo)}</p></div></article>`).join('');
   }
   function home() {
-    return `<div class="hero-wrap"><section class="hero container"><div><p class="eyebrow"><span class="eyebrow-line"></span>INTERVALLO / IL TUO SPAZIO</p><h1>La scuola.<br>Fuori dagli<br><span class="accent">schemi.</span></h1><p class="hero-description">Studiare, incontrarsi, dire la propria.<br>La vita al Buonarroti, tutta in un posto.</p><div class="actions">${button('campus','Esplora il Campus','light')}${button('community','La tua Community','ghost')}</div></div><aside class="orbit-card" aria-label="In evidenza"><div class="orbit-top"><span>UNA SCUOLA. MILLE POSSIBILITÀ.</span><b aria-hidden="true">✦</b></div><div class="orbit-art" aria-hidden="true"><span>i<i>.</i></span></div><p class="orbit-title">Il prossimo passo?<br>Farlo insieme.</p><div class="orbit-links"><a href="#tornei"><span><i class="dot green"></i>Tornei d’istituto</span><small>SCOPRI IL TORNEO</small>${arrow()}</a><a href="#assemblee"><span><i class="dot"></i>Assemblee</span><small>LA TUA VOCE</small>${arrow()}</a><a href="#studio"><span><i class="dot"></i>Study Class</span><small>IN SVILUPPO</small>${arrow()}</a></div></aside></section><div class="hero-bottom container"><span>PENSATO PER GLI STUDENTI DEL BUONARROTI</span><a href="#scopri">Trova il tuo spazio ${arrow('down')}</a></div></div>
-    <section id="scopri" class="section container">${heading('01 / PER TE','Ogni giorno, qualcosa in più.','Dalla tua classe a tutta la scuola.<br>Scegli da dove cominciare.')}<div class="grid three">${featureCard('voice','Assemblee','Uno spazio per le comunicazioni dei rappresentanti e le idee per i prossimi incontri.','assemblee','In sviluppo','orange')}${featureCard('book','Study Class','Trova il tuo gruppo, condividi i dubbi. E quella verifica fa un po’ meno paura.','studio','In sviluppo')}${featureCard('chart','Sondaggi','Come sarà la prossima assemblea? Una pagina per dare spazio alla tua voce.','sondaggi','In sviluppo','blue')}</div></section>
+    return `<div class="hero-wrap"><section class="hero container"><div><p class="eyebrow"><span class="eyebrow-line"></span>INTERVALLO / IL TUO SPAZIO</p><h1>La scuola.<br>Fuori dagli<br><span class="accent">schemi.</span></h1><p class="hero-description">Studiare, incontrarsi, dire la propria.<br>La vita al Buonarroti, tutta in un posto.</p><div class="actions">${button('campus','Esplora il Campus','light')}${button('community','La tua Community','ghost')}</div></div><aside class="orbit-card" aria-label="In evidenza"><div class="orbit-top"><span>UNA SCUOLA. MILLE POSSIBILITÀ.</span><b aria-hidden="true">✦</b></div><div class="orbit-art" aria-hidden="true"><span>i<i>.</i></span></div><p class="orbit-title">Il prossimo passo?<br>Farlo insieme.</p><div class="orbit-links"><a href="#tornei"><span><i class="dot green"></i>Tornei d’istituto</span><small>SCOPRI IL TORNEO</small>${arrow()}</a><a href="#assemblee"><span><i class="dot"></i>Assemblee</span><small>LA TUA VOCE</small>${arrow()}</a><a href="#orario"><span><i class="dot"></i>Variazioni orario</span><small>LA TUA GIORNATA</small>${arrow()}</a></div></aside></section><div class="hero-bottom container"><span>PENSATO PER GLI STUDENTI DEL BUONARROTI</span><a href="#scopri">Trova il tuo spazio ${arrow('down')}</a></div></div>
+    <section id="scopri" class="section container">${heading('01 / PER TE','Ogni giorno, qualcosa in più.','Dalla tua classe a tutta la scuola.<br>Scegli da dove cominciare.')}<div class="grid three">${featureCard('voice','Assemblee','Uno spazio per le comunicazioni dei rappresentanti e le idee per i prossimi incontri.','assemblee','In sviluppo','orange')}${featureCard('book','Study Class','Trova il tuo gruppo, condividi i dubbi. E quella verifica fa un po’ meno paura.','studio','In sviluppo')}${featureCard('chart','Sondaggi','Come sarà la prossima assemblea? Una pagina per dare spazio alla tua voce.','sondaggi','In sviluppo','blue')}</div><article class="home-timetable"><div><p class="eyebrow">ORARI E VARIAZIONI</p><h3>La tua giornata, a colpo d’occhio.</h3><p>Trova la tua classe, consulta le lezioni e scopri le variazioni pubblicate.</p></div>${button('orario','Consulta l’orario')}</article></section>
     <section class="tournament-band"><div class="container tournament-layout"><div><p class="eyebrow">02 / TORNEI D’ISTITUTO</p><h2>Una scuola.<br>Tre sport.<br>La tua squadra.</h2><p>Calcetto, basket e pallavolo: il torneo del Buonarroti ha il suo spazio. Regolamenti, iscrizioni e comunicazioni, tutti sul sito dedicato.</p><div class="actions">${button('tornei','Scopri il torneo')}${link('campus','Tutto il Campus')}</div></div>${sportDisplay()}</div></section>
     <section class="section container">${heading('03 / DALLA TUA SCUOLA','Ci vediamo qui.','Novità e comunicazioni.<br>Un punto da cui ripartire.')}<div>${news()}</div><div class="grid two" style="margin-top:24px">${featureCard('calendar','Oltre la campanella','Musica, incontri e momenti da vivere insieme. Scopri lo spazio dedicato agli eventi.','eventi','Prossimamente','blue')}${featureCard('people','Ogni idea conta.','Le proposte degli studenti e le scelte che fanno crescere la scuola.','community','In sviluppo')}</div></section>
     <aside class="closing"><div class="container"><div><h2>Il bello è esserci.<br>Insieme, ancora di più.</h2><p>Fai spazio alla tua vita a scuola.</p></div>${button('campus','Esplora il Campus','light')}</div></aside>`;
@@ -95,7 +95,7 @@
     return pageHero('Il progetto','intervallo<span class="accent">.</span>','La tua scuola, tutta in un posto. Uno spazio per studiare insieme e vivere il Buonarroti.') + `<div class="page-content container"><div class="grid two"><article class="card help-card"><p class="eyebrow">IL PROGETTO</p><h3 style="margin-top:18px">Un punto di incontro.</h3><p>intervallo. porta sul web le sezioni dell’app: Home, Studio, Community e Campus. Assemblee, eventi, tornei d’istituto, proposte, sconti e merch hanno ciascuno il proprio spazio.</p><p>Questa prima versione è un’anteprima del portale. Il sito del torneo è già consultabile; Study Class, sondaggi e le altre iniziative saranno completati nelle prossime fasi.</p></article><article class="card help-card"><p class="eyebrow">APERTO A TUTTI</p><h3 style="margin-top:18px">Entra e scopri la tua scuola.</h3><p>Tutte le sezioni del portale sono consultabili liberamente, senza login o profilo personale.</p><p>Chat, file, creazione dei gruppi e votazioni non sono ancora attivi. Nessuna risposta ai sondaggi viene raccolta in questa versione.</p>${link('campus','Esplora il Campus')}</article></div></div>`;
   }
   const routes = {
-    home: [home,'Home','home'], campus: [campus,'Campus','campus'], tornei: [tournaments,'Tornei d’istituto','campus'],
+    home: [home,'Home','home'], orario: [() => window.IntervalloOrario.render(),'Variazioni orario','orario'], campus: [campus,'Campus','campus'], tornei: [tournaments,'Tornei d’istituto','campus'],
     studio: [studio,'Study Class','studio'], 'study-class': [studyClass,'Il gruppo','studio'], community: [community,'Community','community'],
     sondaggi: [polls,'Sondaggi','community'], assemblee: [assemblies,'Assemblee','community'],
     eventi: [() => future('eventi'),'Eventi','campus'], sconti: [() => future('sconti'),'Sconti studenti','campus'], merch: [() => future('merch'),'Merch','campus'],
@@ -105,7 +105,7 @@
   menu.addEventListener('click', () => { const open = nav.classList.toggle('is-open'); menu.setAttribute('aria-expanded',String(open)); });
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && nav.classList.contains('is-open')) { closeMenu(); menu.focus(); } });
   function render(moveFocus = true) {
-    let key = location.hash.slice(1) || 'home';
+    let key = location.hash.slice(1).split('?')[0] || 'home';
     if (['profilo','impostazioni','login'].includes(key)) {
       key = 'home';
       history.replaceState(null, '', '#home');
@@ -116,10 +116,11 @@
       return;
     }
     if (key === 'scopri') {
-      if (!document.getElementById('scopri')) renderHomeForAnchor();
+      if (!document.getElementById('scopri')) { window.IntervalloOrario?.unmount(); renderHomeForAnchor(); }
       document.getElementById('scopri')?.scrollIntoView();
       return;
     }
+    window.IntervalloOrario?.unmount();
     const route = routes[key];
     if (!route) {
       main.innerHTML = pageHero('Pagina non trovata','Qui c’è ancora spazio<span class="accent">.</span>','La pagina che cerchi non esiste. Torna alla Home per esplorare il portale.') + `<div class="container page-content">${button('home','Torna alla Home')}</div>`;
@@ -131,6 +132,7 @@
     document.querySelectorAll('[data-nav]').forEach(a => { if (route && a.dataset.nav === route[2]) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current'); });
     closeMenu();
     if (moveFocus) { main.focus({preventScroll:true}); window.scrollTo(0,0); }
+    if (key === 'orario') window.IntervalloOrario.mount();
   }
   function renderHomeForAnchor() {
     main.innerHTML = home();
